@@ -1,0 +1,9 @@
+[Unit]
+Description=Update hijiri.dev public IP in Cloudflare DNS
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/hijiri-cloudflare-dns.env
+ExecStart=/usr/bin/python3 /usr/local/libexec/update-cloudflare-dns.py

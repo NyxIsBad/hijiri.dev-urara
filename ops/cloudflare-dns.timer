@@ -1,0 +1,10 @@
+[Unit]
+Description=Check hijiri.dev public IP every five minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target
