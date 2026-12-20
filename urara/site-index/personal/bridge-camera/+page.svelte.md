@@ -11,7 +11,7 @@ summary:
 
 I've been pretty interested in photography for years now, but have never had the time (or money!) to pursue it on the side. Recently, largely as a consequence of having a salary for the first time (I was too buried in academia in the past to have even internships) and *really* bad financial decisions, I have decided to upgrade my Canon SX40HS to a Sony RX10 III. That's still not a good camera, mind you! And it is used! 
 
-Well, the Canon SX40HS is totally terrible, anyway. It's a bridge camera (which is essentially a fixed lens mirrorless camera) from the very start of the 2010s, and I initially bought a used, damaged version for <$100! It was extremely on a budget at the time, but through hacking it (with [CHDK, who for some godforsaken reason are on fandom](https://chdk.fandom.com/wiki/CHDK)) was able to acquire RAW photos, which made it bearable. I used that camera to take pretty much every picture on my [instagram](https://www.instagram.com/siyuan.nyx/)
+Well, the Canon SX40HS is totally terrible, anyway. It's a bridge camera (which is essentially a fixed lens mirrorless camera) from the very start of the 2010s, and I initially bought a used, damaged version for &lt;$100! It was extremely on a budget at the time, but through hacking it (with [CHDK, who for some godforsaken reason are on fandom](https://chdk.fandom.com/wiki/CHDK)) was able to acquire RAW photos, which made it bearable. I used that camera to take pretty much every picture on my [instagram](https://www.instagram.com/siyuan.nyx/)
 
 # Well, Why Bridge?
 
