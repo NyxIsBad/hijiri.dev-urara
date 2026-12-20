@@ -8,6 +8,6 @@ flags:
   - unlisted
 ---
 
-### Translation Posts (ordered by date descending)
+### Translation Posts (ordered by date ascending)
 
 1. [Music TL and Yorushika](./yorushika)

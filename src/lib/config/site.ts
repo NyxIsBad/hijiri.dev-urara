@@ -3,7 +3,7 @@ import type { SiteConfig } from '$lib/types/site'
 export const site: SiteConfig = {
   author: {
     avatar: '/assets/picture.jpg',
-    bio: 'Some random 21 year old researcher on the internet at the University of Maryland. Majoring in CS and Math, with passion projects in ML/AI, Cybersecurity, and for some reason a lot of Web Dev?',
+    bio: 'Some random 22 year old researcher on the internet. Majoring in CS and Math, with passion projects in ML/AI, Cybersecurity, and for some reason a lot of Web Dev?',
     metadata: [
       {
         icon: 'lucide:github', // see https://icon-sets.iconify.design/heroicons/, components

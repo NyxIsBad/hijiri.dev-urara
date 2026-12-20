@@ -6,7 +6,7 @@ flags:
   - unlisted
 ---
 
-### Guide Posts (ordered by date descending)
+### Guide Posts (ordered by date ascending)
 
 1. [X-Legend Leveling Rewards](./levelingrewards/)
    - A summary of the rewards you receive from the gaia boxes (does not include what you get from envoy cube) because AKDB doesn't show it

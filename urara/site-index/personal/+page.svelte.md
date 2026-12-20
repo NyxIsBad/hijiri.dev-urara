@@ -8,7 +8,8 @@ flags:
   - unlisted
 ---
 
-### Personal Posts (ordered by date descending)
+### Personal Posts (ordered by date ascending)
 
 1. [Trip to Korea](./koreatrip/)
 2. [WSL and Cygwin](./wsl/)
+3. [The Bridge Camera Problem](./bridge-camera/)

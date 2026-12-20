@@ -19,8 +19,8 @@ flags:
 7. [N-Gram Model Evaluation & Training in Machine Learning and LMs](./ml-ngram-evaluation)
 8. [An Introduction to Elementary Logic and Cantor's Theorem](./logic-intro/)
 9. [An Introduction to Propositional Logic](./logic-proplogic/)
-10. [The Łoś–Tarski Preservation Theorem](./logic-los-tarski-preservation-theorem/)
-11. [An introduction to Propositional Logic Proofs](./logic-propproof/)
+10. [An introduction to Propositional Logic Proofs](./logic-propproof/)
+11. [The Łoś–Tarski Preservation Theorem](./logic-los-tarski-preservation-theorem/)
 12. [An Introduction to Propositional Logic Adequacy](./logic-propadequacy/)
 
 ### The Logic Series (in order of reading)
